@@ -1,4 +1,4 @@
-\#Beakjoon Study
+\#Baekjoon Study
 
 
 
